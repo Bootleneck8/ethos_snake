@@ -1,0 +1,55 @@
+body {
+    background-color: black;
+    color: #00ffd0;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    user-select: none;
+    overflow: hidden;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    gap: 10px;
+    justify-content: center;
+}
+
+.logo {
+    width: 30px;
+    height: 30px;
+}
+
+h1 {
+    font-size: 28px;
+    margin: 0;
+}
+
+canvas {
+    background-color: #111;
+    border: 3px solid #00ffd0;
+    display: block;
+    margin: 10px auto;
+    touch-action: none;
+}
+
+.controls {
+    margin-top: 10px;
+}
+
+.controls button {
+    width: 60px;
+    height: 60px;
+    font-size: 24px;
+    margin: 5px;
+    border: none;
+    background-color: #00ffd0;
+    color: black;
+    border-radius: 10px;
+}
+
+.controls button:active {
+    transform: scale(0.95);
+}

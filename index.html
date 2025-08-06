@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+  <title>EthOS Snake Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="header">
+    <img src="ethos-logo.png" alt="EthOS Logo" class="logo" />
+    <h1>EthOS Snake Game</h1>
+  </div>
+  <canvas id="gameCanvas" width="400" height="400"></canvas>
+  <div class="controls">
+    <button onclick="changeDirection('up')">↑</button>
+    <div>
+      <button onclick="changeDirection('left')">←</button>
+      <button onclick="changeDirection('down')">↓</button>
+      <button onclick="changeDirection('right')">→</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
